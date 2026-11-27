@@ -1,12 +1,9 @@
 <?php
-
 function connect() {
     $servername = "localhost";
     $username = "root";
     $password = "";
     $database = "pets";
-
-    mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
     try {
         $conn = new mysqli($servername, $username, $password, $database);
@@ -25,4 +22,3 @@ function find_pet($search, $conn) {
     $stmt->execute();
     return $stmt->get_result();
 }
-

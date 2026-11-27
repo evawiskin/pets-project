@@ -7,7 +7,6 @@
 </head>
 <body>
     <?php
-
     $servername = "localhost";
     $username = "root";
     $password = "";
@@ -17,7 +16,8 @@
 
     //Check connection
     if ($conn->connect_error) {
-        die("An <strong>error</strong> has occurred in adding your pet to the database!" . $conn->connect_error);
+        die("An <strong>error</strong> has occurred in adding 
+        your pet to the database!" . $conn->connect_error);
     }
     echo "Your pet has been <strong>successfully</strong> added to the database!!";
 
